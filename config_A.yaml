@@ -1,0 +1,116 @@
+actions:
+  ally_boost:
+    base_cost: 0.4
+    status_boost_target: 0.3
+    trust_gain_both: 0.4
+  attack:
+    base_cost: 0.4
+    conflict_bonus: 1.5
+    stress_increase_target: 0.4
+    trust_loss_attacker: 0.2
+    trust_loss_target: 0.3
+  parent:
+    base_cost: 1.0
+    effectiveness_multiplier_base: 1.0
+    mentee_runway_boost: 5.0
+    mentee_status_boost: 1.0
+    mentee_trust_boost: 0.5
+    mentor_trust_boost: 0.3
+    norm_strength_boost: 0.02
+  post:
+    base_cost: 0.5
+    skill_quality_range:
+    - 0.3
+    - 0.9
+  reply_support:
+    base_cost: 0.3
+    stress_reduction_receiver: 0.2
+    trust_gain_receiver: 0.3
+    trust_gain_sender: 0.5
+  withdraw:
+    base_cost: 0.1
+    engagement_penalty: 0.5
+    stress_reduction: 0.15
+agent_init:
+  memory_size: 10
+  runway_mean: 100.0
+  runway_std: 20.0
+  status_init: 50.0
+  stress_init: 0.0
+  trust_init: 0.0
+default_strategy:
+  cohort_A:
+    ally_boost: 0.2
+    attack: 0.1
+    parent: 0.1
+    post: 0.25
+    reply_support: 0.25
+    withdraw: 0.1
+  cohort_S:
+    ally_boost: 0.15
+    attack: 0.25
+    parent: 0.05
+    post: 0.22
+    reply_support: 0.13
+    withdraw: 0.2
+density:
+  hysteresis: 0.2
+  threshold: 8.0
+feed:
+  cross_feed_leakage: 0.1
+  reply_slots: 30
+  slots: 20
+  split_feeds: false
+newcomers:
+  influx_rate: 0.05
+  influx_size: 2
+  initial_runway: 50.0
+  initial_status: 20.0
+  survival_threshold_days: 20
+noise:
+  impression_noise: 0.1
+  quality_noise: 0.1
+  ranking_noise: 0.05
+population:
+  cohort_A: 80
+  cohort_S: 120
+  total: 200
+ranking_weights:
+  w_conflict: 0.35
+  w_engage: 0.35
+  w_novelty: 0.15
+  w_trust: 0.15
+ranking_weights_high_density:
+  w_conflict: 0.45
+  w_engage: 0.3
+  w_novelty: 0.15
+  w_trust: 0.1
+resources:
+  A_growth: 0.2
+  S_decay: 1.0
+  impression_reward: 0.002
+  penalty_cost: 0.3
+  trust_reward: 0.5
+simulation:
+  exit_threshold: 0.0
+  seeds: 50
+  timesteps: 300
+social_fabric:
+  legibility_conflict_penalty: 0.02
+  legibility_density_penalty: 0.01
+  legibility_init: 0.8
+  legibility_noise: 0.005
+  legibility_trust_signal_boost: 0.01
+  norm_attack_penalty: 0.015
+  norm_decay_rate: 0.001
+  norm_parent_boost: 0.02
+  norm_strength_init: 0.7
+  norm_support_boost: 0.01
+  norm_withdraw_penalty: 0.005
+stress:
+  attack_received: 0.4
+  loss_penalty: 0.3
+  low_runway_increase: 0.5
+  low_runway_threshold: 20.0
+  successful_post: -0.1
+  support_received: -0.2

@@ -1,0 +1,32 @@
+{
+  "none": {
+    "norm_recovery_rate": 0.0,
+    "trust_recovery_rate": 0.0,
+    "mentor_recovery_rate": 0.0,
+    "avg_recovery_time": null
+  },
+  "increase_feed_slots": {
+    "norm_recovery_rate": 0.15,
+    "trust_recovery_rate": 1.0,
+    "mentor_recovery_rate": 0.45,
+    "avg_recovery_time": 59.2
+  },
+  "trust_heavy_algorithm": {
+    "norm_recovery_rate": 0.05,
+    "trust_recovery_rate": 1.0,
+    "mentor_recovery_rate": 0.55,
+    "avg_recovery_time": 64.94736842105263
+  },
+  "boost_norms": {
+    "norm_recovery_rate": 0.1,
+    "trust_recovery_rate": 1.0,
+    "mentor_recovery_rate": 0.35,
+    "avg_recovery_time": 18.95
+  },
+  "combined": {
+    "norm_recovery_rate": 0.15,
+    "trust_recovery_rate": 1.0,
+    "mentor_recovery_rate": 0.5,
+    "avg_recovery_time": 29.555555555555557
+  }
+}
